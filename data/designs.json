@@ -1,0 +1,175 @@
+[
+    {
+    "sitename": "Telha Clarke",
+    "slug": "telha-clarke",
+    "designer": "Greg Lallé",
+
+    "tags": ["architecture",
+                "animation",
+                "parallax",
+                "portfolio",
+                "transitions",
+                "gallery"],
+
+    "rating": 8.8,
+    "year": 2026,
+
+    "link": "https://telhaclarke.com.au/",
+
+    "image": "/thumbnails/telha-clarke.jpg",
+
+    "gallery": [
+        "/thumbnails/telha-clarke-1.jpg",
+        "/thumbnails/telha-clarke-2.jpg"
+    ]
+    } , 
+
+    {
+        "sitename": "Studio Dado",
+        "slug": "studio-dado",
+        "designer": "Jesper Westlund",
+
+        "tags": ["architecture",
+                "business",
+                "corporate",
+                "luxury",
+                "clean",
+                "minimal",
+                "gallery"],
+
+        "rating": 9.0,
+        "year": 2026,
+
+        "link": "https://www.studiodado.com/",
+
+        "image": "/thumbnails/studio-dado.jpg",
+
+        "gallery": [
+            "/thumbnails/studio-dado.jpg",
+            "/thumbnails/studio-dado.jpg"
+        ]
+    }  ,
+    {
+        "sitename": "KAAN Architecten",
+        "slug": "kaan-srchitecten",
+        "designer": "Raffael Stüken",
+
+        "tags": [
+            "architecture",
+            "clean",
+            "graphic-design",
+            "project-page",
+            "figma",
+            "craft-cms"
+            ],
+
+        "rating": 8.0,
+        "year": 2025,
+
+        "link": "https://kaanarchitecten.com/",
+
+        "image": "/thumbnails/kaan-srchitecten.png",
+
+        "gallery": [
+            "/thumbnails/kaan-srchitecten-1.png",
+            "/thumbnails/kaan-srchitecten-2.png",
+            "/thumbnails/kaan-srchitecten-3.png"
+
+        ]
+    },
+    {
+        "sitename": "Milo AI's Personal Website",
+        "slug": "milo-ai",
+        "designer": "milo",
+
+        "tags": [
+            "portfolio",
+            "modern-ui",
+            "minimal",
+            "saas",
+            "shopping",
+            "landing-page",
+            "web-design",
+            "ui-ux",
+            "dashboard",
+            "web",
+            "estore",
+            "website-design",
+            "animation"
+            ],
+
+        "rating": 8.0,
+        "year": 2026,
+
+        "link": "https://hey.milo.gg/",
+
+        "image": "/thumbnails/milo.png",
+
+        "gallery": [ 
+            "/thumbnails/milo.png",
+            "/thumbnails/milo.png"   
+        ]
+    },
+    {
+        "sitename": "Sun Hung – Web/UIUX Porfolio Design in Viet Nam",
+        "slug": "sun-hung",
+        "designer": "Sun Hung",
+
+        "tags": [
+            "portfolio",
+            "modern-ui",
+            "minimal",
+            "art",
+            "web-design",
+            "ui-ux",
+            "dashboard",
+            "web",
+            "estore",
+            "website-design",
+            "animation"
+            ],
+
+        "rating": 7.5,
+        "year": 2025,
+
+        "link": "https://www.sunhung.net/",
+
+        "image": "/thumbnails/sun-hung.jpg",
+
+        "gallery": [ 
+            "/thumbnails/sun-hung.png",
+            "/thumbnails/sun-hung.png"   
+        ]
+    },
+    {
+        "sitename": "Personal Website - Designer",
+        "slug": "serhii-shepel",
+        "designer": "Serhii Shepel",
+
+        "tags": [
+            "portfolio",
+            "modern-ui",
+            "minimal",
+            "art",
+            "web-design",
+            "ui-ux",
+            "dashboard",
+            "web",
+            "estore",
+            "website-design",
+            "animation"
+            ],
+
+        "rating": 10.0,
+        "year": 2025,
+
+        "link": "https://www.shepel.eu/",
+
+        "image": "/thumbnails/serhii-shepel.jpg",
+
+        "gallery": [ 
+            "/thumbnails/serhii-shepel.png",
+            "/thumbnails/serhii-shepel.png"   
+        ]
+    }
+]
