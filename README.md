@@ -1,36 +1,92 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌟 Lumina — Design Inspiration Platform (Websites designs)
 
-## Getting Started
+Lumina is a modern web-based design inspiration platform built with **Next.js**, **Tailwind CSS**, and **shadcn/ui**.  
+It showcases curated web designs, detailed case studies, advanced filtering, and smooth navigation for discovering high-quality digital experiences.
 
-First, run the development server:
+🔗 **Live Demo:**  
+https://lumina-shivashankarbyri.vercel.app/
 
-```bash
+---  
+
+## ✨ Features
+
+- 🎨 Curated gallery of modern web designs
+- 🔍 Search and filter by category, tags, rating, and year
+- 📂 Dynamic slug pages for each design
+- 🌙 Dark & Light theme support
+- 📱 Fully responsive layout
+- 🧭 Sticky navigation with dropdown & mobile menu
+- 💳 Pricing plans (Free / Pro / Ultra)
+- 🔐 Login & Signup pages (UI only)
+- 🖼️ Image preview with lightbox zoom
+
+---
+
+## 🛠 Tech Stack
+
+- **Framework:** Next.js (App Router) v16.1.6
+- **Styling:** Tailwind CSS 4.1.18
+- **UI Components:** shadcn/ui + Radix UI 1.4.3
+- **Language:** TypeScript 5.9.3
+- **Deployment:** Vercel
+
+---
+## 📊 Dataset Used
+
+I collected approximately 20 website design samples across 5–6 different categories. These were gathered from design inspiration platforms such as Awwwards and Dribbble. The designs were saved as images, and relevant textual content was extracted for analysis.
+
+This project was created strictly for educational and personal learning purposes and is not intended for any commercial use.
+
+## 🛠 Data Collection Method
+
+- Manually curated website designs from Awwwards and Dribbble  
+- Captured screenshots and downloaded preview images  
+- Extracted visible textual content manually  
+- Organized metadata (title, category, year, tags, rating) into JSON files  
+- No automated scraping was used
+
+---
+## 📁 Project Structure
+├── app/
+│ ├── page.tsx
+│ ├── gallery/
+│ ├── layout.tsx
+│ └── globals.css
+├── components/
+│ ├── Navbar.tsx
+│ ├── ClientNavbar.tsx
+│ └── ui/
+├── data/
+│ ├── designs.json
+│ └── testimonials.ts
+├── lib/
+│ └── utils.ts
+├── public/
+│ └── thumbnails/
+└── components.json
+
+
+---
+
+## 🚀 Getting Started (Local Setup)
+
+Clone the repository:
+
+
+git clone https://github.com/your-username/lumina.git
+cd lumina
+
+
+## Install dependencies:
+
+npm install
+
+
+##Run development server:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Open in browser:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+http://localhost:3000
