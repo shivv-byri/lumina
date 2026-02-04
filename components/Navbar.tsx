@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -33,6 +34,8 @@ const categories = [
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
+  const [searchValue, setSearchValue] = useState("");
+  const router = useRouter();
 
   /* Scroll detection */
   useEffect(() => {
@@ -44,9 +47,26 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  const handleSearchSubmit = () => {
+    const query = searchValue.trim();
+    const params = new URLSearchParams();
+    if (query) {
+      params.set("q", query);
+    }
+
+    const url = params.toString() ? `/gallery?${params.toString()}` : "/gallery";
+    router.push(url);
+  };
+
+  const handleCategoryClick = (category: string) => {
+    const params = new URLSearchParams();
+    params.set("categories", category);
+    router.push(`/gallery?${params.toString()}`);
+  };
+
   return (
     <nav
-      className={`fixed  top-0 z-50 w-full transition-all duration-300
+      className={`fixed top-0 z-50 h-16 w-full transition-colors duration-300
       ${
         scrolled
           ? "border-b border-white/10 bg-zinc-950/70 backdrop-blur-xl"
@@ -59,6 +79,10 @@ export default function Navbar() {
         <Link
           href="/"
           className="text-base font-bold tracking-[0.35em] text-white"
+          onClick={(event) => {
+            event.preventDefault();
+            window.location.assign("/");
+          }}
         >
           LUMINA
         </Link>
@@ -104,6 +128,7 @@ export default function Navbar() {
                         bg-white/5 text-white
                         hover:bg-white/15
                       "
+                      onClick={() => handleCategoryClick(item)}
                     >
                       {item}
                     </Button>
@@ -123,6 +148,13 @@ export default function Navbar() {
               border-white/10
               focus-visible:ring-indigo-500
             "
+            value={searchValue}
+            onChange={(event) => setSearchValue(event.target.value)}
+            onKeyDown={(event) => {
+              if (event.key === "Enter") {
+                handleSearchSubmit();
+              }
+            }}
           />
         </div>
 
@@ -132,28 +164,40 @@ export default function Navbar() {
           <Button
             variant="ghost"
             className="cursor-pointer text-white hover:bg-white/10"
+            asChild
           >
-            Submit
-          </Button>
-
-          <Button
-            className="cursor-pointer text-white hover:bg-white/10"
-          >
-            Get Pro
+            <Link href="/gallery">Gallery</Link>
           </Button>
 
           <Button
             variant="ghost"
             className="cursor-pointer text-white hover:bg-white/10"
+            asChild
           >
-            Login
+            <Link href="/submit">Submit</Link>
+          </Button>
+
+          <Button
+            className="cursor-pointer text-white hover:bg-white/10"
+            asChild
+          >
+            <Link href="/pricing">Get Pro</Link>
+          </Button>
+
+          <Button
+            variant="ghost"
+            className="cursor-pointer text-white hover:bg-white/10"
+            asChild
+          >
+            <Link href="/login">Login</Link>
           </Button>
 
           <Button
             variant="secondary"
             className="cursor-pointer cursor-pointer text-white hover:bg-white/10"
+            asChild
           >
-            Signup
+            <Link href="/signup">Signup</Link>
           </Button>
 
         </div>
@@ -203,13 +247,14 @@ export default function Navbar() {
                     Explore
                   </p>
 
-                  <div className="grid grid-cols-2 gap-2">
+                  <div className="flex flex-col gap-2">
                     {categories.map((item) => (
                       <Button
                         key={item}
                         variant="secondary"
                         size="sm"
                         className="justify-start rounded-full cursor-pointer"
+                        onClick={() => handleCategoryClick(item)}
                       >
                         {item}
                       </Button>
@@ -218,41 +263,47 @@ export default function Navbar() {
 
                 </div>
 
-                {/* Search */}
-                <Input
-                  placeholder="Search designs…"
-                  className="bg-white/5 text-white border-white/10"
-                />
-
                 {/* Actions */}
                 <div className="flex flex-col gap-2">
 
                   <Button
                     variant="ghost"
                     className="cursor-pointer text-white hover:bg-white/10"
+                    asChild
                   >
-                    Submit
+                    <Link href="/gallery">Gallery</Link>
                   </Button>
 
                   <Button
                     variant="ghost"
                     className="cursor-pointer text-white hover:bg-white/10"
+                    asChild
                   >
-                    Get Pro
+                    <Link href="/submit">Submit</Link>
                   </Button>
 
                   <Button
                     variant="ghost"
                     className="cursor-pointer text-white hover:bg-white/10"
+                    asChild
                   >
-                    Login
+                    <Link href="/pricing">Get Pro</Link>
                   </Button>
 
                   <Button
                     variant="ghost"
                     className="cursor-pointer text-white hover:bg-white/10"
+                    asChild
                   >
-                    Signup
+                    <Link href="/login">Login</Link>
+                  </Button>
+
+                  <Button
+                    variant="ghost"
+                    className="cursor-pointer text-white hover:bg-white/10"
+                    asChild
+                  >
+                    <Link href="/signup">Signup</Link>
                   </Button>
 
                 </div>

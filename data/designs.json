@@ -24,31 +24,7 @@
     ]
     } , 
 
-    {
-        "sitename": "Studio Dado",
-        "slug": "studio-dado",
-        "designer": "Jesper Westlund",
-
-        "tags": ["architecture",
-                "business",
-                "corporate",
-                "luxury",
-                "clean",
-                "minimal",
-                "gallery"],
-
-        "rating": 9.0,
-        "year": 2026,
-
-        "link": "https://www.studiodado.com/",
-
-        "image": "/thumbnails/studio-dado.jpg",
-
-        "gallery": [
-            "/thumbnails/studio-dado.jpg",
-            "/thumbnails/studio-dado.jpg"
-        ]
-    }  ,
+    
     {
         "sitename": "KAAN Architecten",
         "slug": "kaan-srchitecten",
@@ -71,7 +47,7 @@
         "image": "/thumbnails/kaan-srchitecten.png",
 
         "gallery": [
-            "/thumbnails/kaan-srchitecten-1.png",
+            "/thumbnails/kaan-srchitecten.png",
             "/thumbnails/kaan-srchitecten-2.png",
             "/thumbnails/kaan-srchitecten-3.png"
 
@@ -106,6 +82,7 @@
         "image": "/thumbnails/milo.png",
 
         "gallery": [ 
+            "/thumbnails/milo.png",
             "/thumbnails/milo.png",
             "/thumbnails/milo.png"   
         ]
@@ -142,6 +119,31 @@
         ]
     },
     {
+        "sitename": "Studio Dado",
+        "slug": "studio-dado",
+        "designer": "Jesper Westlund",
+
+        "tags": ["architecture",
+                "business",
+                "corporate",
+                "luxury",
+                "clean",
+                "minimal",
+                "gallery"],
+
+        "rating": 9.0,
+        "year": 2026,
+
+        "link": "https://www.studiodado.com/",
+
+        "image": "/thumbnails/studio-dado.jpg",
+
+        "gallery": [
+            "/thumbnails/studio-dado.jpg",
+            "/thumbnails/studio-dado.jpg"
+        ]
+    }  ,
+    {
         "sitename": "Personal Website - Designer",
         "slug": "serhii-shepel",
         "designer": "Serhii Shepel",
@@ -170,6 +172,434 @@
         "gallery": [ 
             "/thumbnails/serhii-shepel.png",
             "/thumbnails/serhii-shepel.png"   
+        ]
+    },
+    {
+        "sitename": "MILEZ ",
+        "slug": "milez",
+        "designer": "MILEZ Taisei Dofuku",
+
+        "tags": [
+            "art-illustration",
+            "culture-education",
+            "photography",
+            "photo-video",
+            "transitions",
+            "sound-audio",
+            "webgl"
+            ],
+
+        "rating": 8.4,
+        "year": 2026,
+
+        "link": "https://milez.jp/",
+
+        "image": "/thumbnails/milez.jpg",
+
+        "gallery": [ 
+            "/thumbnails/milez.jpg",
+            "/thumbnails/milez.png" 
+        ]
+    },
+    {
+        "sitename": "mfrports",
+        "slug": "mfrports",
+        "designer": "erik-muffler",
+
+        "tags": [
+            "art-illustration",
+            "culture-education",
+            "photography",
+            "photo-video",
+            "transitions",
+            "sound-audio",
+            "webgl"
+            ],
+
+        "rating": 8.4,
+        "year": 2026,
+
+        "link": "https://mfrports.com/",
+
+        "image": "/thumbnails/mfrports.png",
+
+        "gallery": [ 
+            "/thumbnails/mfrports.png",
+            "/thumbnails/mfrports-1.jpg",
+            "/thumbnails/mfrports-2.png"  ,
+            "/thumbnails/mfrports-3.png"   
+        ]
+    },
+       {
+        "sitename": "Roundglass Sustain",
+        "slug": "roundglass-sustain",
+        "designer": "leah.fazzio",
+
+       "tags": [
+            "design-agencies",
+            "web-interactive",
+            "photography",
+            "animation",
+            "portfolio",
+            "typography",
+            "video",
+            "gsap",
+            "figma",
+            "python"
+            ],
+
+        "rating": 8.4,
+        "year": 2026,
+
+        "link": "https://roundglasssustain.com/",
+
+        "image": "/thumbnails/roundglass-sustain.png",
+
+        "gallery": [ 
+            "/thumbnails/roundglass-sustain.png",
+            "/thumbnails/roundglass-sustain-1.png",
+            "/thumbnails/roundglass-sustain-2.png"  ,
+            "/thumbnails/roundglass-sustain-3.png"   
+        ]
+    },
+     {
+        "sitename": "Odoo web design",
+        "slug": "odoo-webdesign",
+        "designer": "Odoo",
+
+      "tags": [
+            "design-agencies",
+            "web-interactive",
+            "photography",
+            "animation",
+            "portfolio",
+            "typography",
+            "video",
+            "gsap",
+            "figma",
+            "python"
+            ],
+
+        "rating": 7.0,
+        "year": 2025,
+
+        "link": "https://design.odoo.com/",
+
+        "image": "/thumbnails/odoo-webdesign.jpg",
+
+        "gallery": [ 
+            "/thumbnails/odoo-webdesign.jpg",
+            "/thumbnails/odoo-webdesign-1.jpg",
+            "/thumbnails/odoo-webdesign-2.jpg"  ,
+            "/thumbnails/odoo-webdesign-3.jpg"   
+        ]
+    },
+     {
+        "sitename": "Bruno's Portfolio",
+        "slug": "bruno-simon",
+        "designer": "Bruno Simon",
+
+      "tags": [
+             "games-entertainment",
+                "web-interactive",
+                "3d",
+                "webgl",
+                "gsap",
+                "three-js"
+            ],
+
+        "rating": 8.0,
+        "year": 2026,
+
+        "link": "https://bruno-simon.com/",
+
+        "image": "/thumbnails/bruno-simon.png",
+
+        "gallery": [ 
+            "/thumbnails/bruno-simon.png",
+            "/thumbnails/bruno-simon.png"  
+        ]
+    },
+    {
+        "sitename": "The Great War",
+        "slug": "aditya-bharadwaj",
+        "designer": "aditya-bharadwaj",
+
+      "tags": [
+             "art-illustration",
+                "film-tv",
+                "experimental",
+                "responsive-design",
+                "unusual-navigation",
+                "project-page",
+                "css",
+                "html5",
+                "anime-js"
+            ],
+
+        "rating": 8.20,
+        "year": 2026,
+
+        "link": "https://thegreatwar.org/",
+
+        "image": "/thumbnails/aditya-bharadwaj.png",
+
+        "gallery": [ 
+            "/thumbnails/aditya-bharadwaj.png",
+            "/thumbnails/aditya-bharadwaj-2.png"  ,
+            "/thumbnails/aditya-bharadwaj-3.png"  
+        ]
+    },
+    {
+        "sitename": "Shoya Kajita – Portfolio",
+        "slug": "shoya-kajita",
+        "designer": "Shoya Kajita",
+
+      "tags": [
+             "web-interactive",
+            "experimental",
+            "animation",
+            "portfolio",
+            "3d",
+            "gestures-interaction",
+            "filters-effects",
+            "webgl",
+            "three-js",
+            "glsl"
+            ],
+
+        "rating": 7.0,
+        "year": 2026,
+
+        "link": "https://shoya-kajita.com/",
+
+        "image": "/thumbnails/shoya-kajita.png",
+
+        "gallery": [ 
+            "/thumbnails/shoya-kajita.png",
+            "/thumbnails/shoya-kajita-1.png",
+            "/thumbnails/shoya-kajita-2.png",
+            "/thumbnails/shoya-kajita-3.png",
+            "/thumbnails/shoya-kajita-4.png"
+        ]
+    },
+     {
+        "sitename": "OCCUPY",
+        "slug": "occupy",
+        "designer": "Una Huang",
+
+      "tags": [
+             "web-interactive",
+            "experimental",
+            "luxury",
+            "single-page",
+            "video",
+            "storytelling",
+            "3d",
+            "interaction-design",
+            "photo-video",
+            "wordpress",
+            "gsap",
+            "figma"
+            ],
+
+        "rating": 7.0,
+        "year": 2026,
+
+        "link": "https://occupied.unadsgn.tw/",
+
+        "image": "/thumbnails/occupy.jpg",
+
+        "gallery": [ 
+             "/thumbnails/occupy.jpg",
+              "/thumbnails/occupy-1.jpg",
+               "/thumbnails/occupy-2.jpg"
+        ]
+    },
+    {
+        "sitename": "XRecer",
+        "slug": "gujincheng",
+        "designer": "gujincheng",
+
+      "tags": [
+            "music-sound",
+  "technology",
+  "web-interactive",
+  "animation",
+  "responsive-design",
+  "3d",
+  "webgl",
+  "three-js"
+            ],
+
+        "rating": 8.90,
+        "year": 2026,
+
+        "link": "https://www.xrecer.com/",
+
+        "image": "/thumbnails/gujincheng.png",
+
+        "gallery": [ 
+             "/thumbnails/gujincheng.png"
+             
+        ]
+    },
+    {
+        "sitename": "The Lot Radio",
+        "slug": "decimal",
+        "designer": "Decimal",
+
+      "tags": [
+           "music-sound",
+  "video",
+  "gallery",
+  "sound-audio",
+  "about-page",
+  "next-js",
+  "tailwind",
+  "contentful"
+            ],
+
+        "rating": 7.0,
+        "year": 2026,
+
+        "link": "https://www.thelotradio.com/",
+
+        "image": "/thumbnails/decimal.jpg",
+
+        "gallery": [ 
+             "/thumbnails/decimal.jpg",
+             "/thumbnails/decimal-1.jpg",
+             "/thumbnails/decimal-2.jpg",
+             "/thumbnails/decimal-3.jpg",
+             "/thumbnails/decimal-4.jpg"
+        ]
+    },
+    {
+        "sitename": "The State of AI at Work",
+        "slug": "asana-design",
+        "designer": "Asana Design",
+
+      "tags": [
+           "art-illustration",
+  "technology",
+  "web-interactive",
+  "animation",
+  "data-visualization",
+  "interaction-design",
+  "after-effects",
+  "figma",
+  "adobe-illustrator"
+            ],
+
+        "rating": 8.0,
+        "year": 2026,
+
+        "link": "https://asana.com/resources/state-of-ai-work?chapter=introduction",
+
+        "image": "/thumbnails/asana-design.jpg",
+
+        "gallery": [ 
+              "/thumbnails/asana-design.jpg"
+        ]
+    },
+    {
+        "sitename": "DINO TAENG",
+        "slug": "dino-taeng",
+        "designer": "FAVE",
+
+      "tags": [
+           "art-illustration",
+            "e-commerce",
+            "web-interactive",
+            "animation",
+            "big-background-images",
+            "colorful",
+            "illustration",
+            "storytelling",
+            "interaction-design",
+            "gsap",
+            "lottie",
+            "figma"
+            ],
+
+        "rating": 9.0,
+        "year": 2026,
+
+        "link": "https://dinotaeng.com/",
+
+        "image": "/thumbnails/adino-taeng.png",
+
+        "gallery": [ 
+             "/thumbnails/adino-taeng.png",
+             "/thumbnails/adino-taeng-1.jpg",
+             "/thumbnails/adino-taeng-2.png",
+             "/thumbnails/adino-taeng-3.jpg",
+             "/thumbnails/adino-taeng-4.png"
+        ]
+    },
+    {
+        "sitename": "Farm Africa",
+        "slug": "farmafrica",
+        "designer": "The Web Kitchen",
+
+      "tags": [
+           "culture-education",
+            "web-interactive",
+            "social-responsibility",
+            "illustration",
+            "storytelling",
+            "photo-video",
+            "microinteractions",
+            "wordpress",
+            "figma"
+            ],
+
+        "rating": 9.0,
+        "year": 2026,
+
+        "link": "https://www.farmafrica.org/",
+
+        "image": "/thumbnails/farmafrica.jpg",
+
+        "gallery": [ 
+             "/thumbnails/farmafrica.jpg",
+             "/thumbnails/farmafrica-1.jpg",
+             "/thumbnails/farmafrica-2.png",
+             "/thumbnails/farmafrica-3.jpg",
+             "/thumbnails/farmafrica-4.jpg"
+        ]
+    },
+    {
+        "sitename": "Explore Primland",
+        "slug": "outpost",
+        "designer": "The Web Kitchen",
+
+      "tags": [
+           "culture-education",
+            "web-interactive",
+            "social-responsibility",
+            "illustration",
+            "storytelling",
+            "photo-video",
+            "microinteractions",
+            "wordpress",
+            "figma"
+            ],
+
+        "rating": 9.0,
+        "year": 2026,
+
+        "link": "https://explore.ownprimland.com/",
+
+        "image": "/thumbnails/outpost.jpg",
+
+        "gallery": [ 
+             "/thumbnails/outpost.jpg",
+             "/thumbnails/outpost-1.png",
+             "/thumbnails/outpost-2.png",
+             "/thumbnails/outpost-3.png"
+
         ]
     }
 ]
